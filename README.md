@@ -1,5 +1,7 @@
 # Jeti Kuala Perlis
 
+[**Buka paparan 3D interaktif**](https://fiqzrilarz.my/3D-Jeti-Kuala-Perlis/web/) · [Muat turun pakej aset](https://fiqzrilarz.my/3D-Jeti-Kuala-Perlis/web/Kuala-Perlis.zip)
+
 Model 3D Terminal Feri Kuala Perlis untuk game dan paparan interaktif berasaskan Three.js. Seret untuk putar, skrol untuk zum dan klik dua kali untuk fokus. Pilih **Lapisan** untuk menyorokkan bumbung atau melihat terminal tanpa kenderaan, landskap dan feri.
 
 ![Paparan keseluruhan terminal dan dermaga](endstart.jpg)
