@@ -1,0 +1,1 @@
+const fs=require('fs'),v=require('gltf-validator');for(let f of fs.readdirSync('web').filter(s=>s.endsWith('.glb')))v.validateBytes(new Uint8Array(fs.readFileSync('web/'+f))).then(r=>console.log(f,r.issues.numErrors,r.issues.numWarnings,r.issues.messages.slice(0,2),r.info.totalTriangleCount))

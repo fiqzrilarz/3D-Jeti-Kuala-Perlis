@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jeti Kuala Perlis · Model 3D</title><link rel="stylesheet" href="style.css"><link rel="icon" href="data:,"></head>
+<body><main id="stage" aria-label="Paparan interaktif Terminal Feri Kuala Perlis"></main>
+<header>
+<div class="brand"><svg class="mark" viewBox="0 0 56 56" fill="none"><rect width="56" height="56" rx="16" fill="#123640"/><circle cx="37" cy="17" r="7" fill="#ffac58"/><g stroke="white" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round"><path d="M17 25v-7h18v7m-13-7v-5h8v5M16 35l-4-8 14-5 15 5-4 8M26 23v10M10 39q4 3 9 0t9 0 9 0 9 0"/></g></svg>
+<div><div class="eyebrow"><i data-lucide="map-pin"></i>PERLIS, MALAYSIA</div><h1>Jeti Kuala Perlis</h1></div></div>
+<div class="actions"><button class="pale" id="info" title="Maklumat model" aria-label="Maklumat model"><i data-lucide="info"></i></button>
+<button class="primary" id="download" aria-label="Muat turun model"><i data-lucide="download"></i><span>Muat turun</span><i class="chev" data-lucide="chevron-down"></i></button></div></header>
+<aside hidden id="files"><h2>Muat turun aset</h2>
+<a href="Kuala-Perlis.glb" download><i data-lucide="boxes"></i><div>Model lengkap<small>GLB · 6.7 MB</small></div></a>
+<a href="Terminal.glb" download><i data-lucide="building-2"></i><div>Terminal sahaja<small>GLB · 5.7 MB</small></div></a>
+<a href="Feri.glb" download><i data-lucide="ship"></i><div>Feri penumpang<small>GLB · 553 KB</small></div></a>
+<a href="Collision.glb" download><i data-lucide="box"></i><div>Mesh perlanggaran<small>GLB · 157 KB</small></div></a>
+<a href="Kuala-Perlis.zip" download><i data-lucide="package"></i><div>Pakej game<small>ZIP · Semua aset dan panduan</small></div></a></aside>
+<div class="tools">
+<div class="pale column"><button id="layers" title="Lapisan" aria-label="Lapisan"><i data-lucide="layers"></i></button></div>
+<div class="pale column"><button id="plus" title="Zum masuk (+)" aria-label="Zum masuk"><i data-lucide="plus"></i></button><button id="minus" title="Zum keluar (−)" aria-label="Zum keluar"><i data-lucide="minus"></i></button><button id="reset" title="Tetapkan semula (R)" aria-label="Tetapkan semula"><i data-lucide="rotate-ccw"></i></button></div>
+<div class="pale column"><button id="full" title="Skrin penuh" aria-label="Skrin penuh"><i data-lucide="maximize"></i></button></div></div>
+<aside hidden id="options"><h2>Lapisan model</h2></aside>
+<div id="loading">Memuatkan model…</div>
+<footer><button id="compass" title="Pandang ke utara" aria-label="Pandang ke utara"><svg viewBox="0 0 64 64"><text x="32" y="13" text-anchor="middle" font-size="12" font-weight="800" fill="#15383e">U</text><path d="M32 17 24 36 32 32 40 36Z" fill="#e56d3e"/><path d="M32 52 24 36 32 32 40 36Z" fill="#15383e"/></svg></button>
+<div class="bottom"><div id="hint"><span><i data-lucide="mouse"></i>Seret untuk putar</span><b></b><span>Skrol untuk zum</span><b></b><span>Klik kanan untuk alih</span></div>
+<nav class="pale" aria-label="Sudut kamera">
+<button class="active"><i data-lucide="box"></i>Keseluruhan</button>
+<button><i data-lucide="door-open"></i>Pintu masuk</button>
+<button><i data-lucide="armchair"></i>Dewan</button>
+<button><i data-lucide="anchor"></i>Jeti</button>
+<button><i data-lucide="ship"></i>Feri</button>
+</nav></div>
+<button class="pale" id="spin" title="Putaran automatik" aria-label="Putaran automatik" aria-pressed="false"><i data-lucide="orbit"></i></button></footer>
+<dialog id="about"><button aria-label="Tutup" class="close"><i data-lucide="x"></i></button>
+<div class="eyebrow">MAKLUMAT MODEL</div><h2>Terminal Feri Kuala Perlis</h2>
+<p>Model ini merangkumi dewan penumpang, laluan berbumbung merentasi jalan dan dermaga di tepi muara.</p>
+<div class="specs"><div>89,094<small>Segi tiga</small></div><div>1 unit = 1 m<small>Skala model</small></div><div>GLB<small>glTF 2.0</small></div></div>
+<p>Fasad mengikut foto 2019. Jejak dewan sekitar 52 × 65 m dan panjang dermaga sekitar 200 m dianggarkan daripada imej udara. Bahagian dalam, ketinggian, feri dan kelengkapan dermaga ialah tafsiran untuk game.</p>
+<p>Seret dengan satu jari untuk putar. Gunakan dua jari untuk zum atau alih. Klik dua kali pada model untuk fokus. Tekan R untuk kembali ke pandangan asal.</p>
+<a href="Panduan.txt" target="_blank">Panduan dan sumber rujukan ↗</a></dialog>
+<script src="app.js" defer></script></body></html>

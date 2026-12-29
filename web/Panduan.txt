@@ -1,0 +1,41 @@
+﻿JETI KUALA PERLIS
+Terminal penumpang dan dermaga | Aset persekitaran 3D
+
+CARA MEMILIH FAIL
+• Terminal.glb — 72,344 segi tiga dalam 9 kumpulan. Gunakan untuk latar game tanpa feri, kenderaan dan landskap. Tapak, jalan, lampu dan kelengkapan kekal disertakan.
+• Kuala-Perlis.glb — 89,094 segi tiga dalam 12 kumpulan. Versi lengkap termasuk feri, landskap dan kenderaan.
+• Feri.glb — 5,450 segi tiga. Titik asal di paras air. Termasuk laluan pendek untuk menaiki feri di bahagian belakang.
+• Collision.glb — 2,520 segi tiga. Anggaran halangan statik untuk lantai, dinding, kaunter, beberapa kerusi, tiang dan pengadang. Ia tidak meliputi semua objek, tepi dermaga, kenderaan, feri atau bumbung.
+• Kuala-Perlis.blend — Fail Blender 4.3.2. Tekstur disertakan. Pilih Material Preview untuk melihat tekstur papan tanda. Dalam Outliner, objek Collision disembunyikan dan ditetapkan sebagai rangka dawai.
+
+IMPORT
+1. Pilih satu GLB terminal. Semua GLB menggunakan meter, paksi Y ke atas dan arah +Z ke pintu masuk. Titik asal terminal berada di tengah dewan pada paras lantai. Dalam Blender, paksi Z menghala ke atas.
+2. Untuk memasang feri berasingan bersama Terminal.glb, gunakan koordinat glTF (−76, −2.05, −87.15). Dalam Blender gunakan (−76, 87.15, −2.05). Paras air pratonton ialah −2.05 m. Permukaan air, langit dan cahaya datang daripada paparan web. Tambah air dan pencahayaan sendiri dalam enjin.
+3. Import Collision.glb pada kedudukan, skala dan putaran yang sama dengan terminal. Jadikannya collider mesh statik tanpa paparan. Semak bukaan pintu, halangan dan tepi dermaga mengikut saiz watak. Dalam Godot boleh guna Create Trimesh Static Body. Dalam Unity, gunakan pengimport glTF seperti glTFast dan tambah MeshCollider tanpa Convex pada objek statik.
+4. Kekalkan COLOR_0 sebagai pengganda warna asas dalam ruang linear. Tekstur jubin, logam, konkrit, jalan, papan tanda dan bayang sentuhan lantai disimpan dalam GLB. Sesetengah bahan menggunakan UV kedua untuk ambient occlusion. Pastikan tekstur bumbung dan daun dipaparkan dua muka. Kaca menggunakan bahan legap berwarna supaya kos paparan rendah. Tiada LOD automatik, navigasi, fizik, animasi atau skrip game.
+5. Untuk mengubah suai model, gunakan Blender atau skrip Python dalam folder sumber. Jika menyunting mesh, semak semula bayang sentuhan lantai yang telah dibakar. Feri dalam fail GLB lengkap berkongsi titik asal terminal. Feri dalam fail Blender dan Feri.glb mempunyai titik asal setempat.
+
+KAJIAN TAPAK DAN HAD KETEPATAN
+Tumpuan model ialah Terminal Feri Kuala Perlis untuk laluan ke Langkawi, berhampiran 6.398° U, 100.129° T. Kompleks perikanan di timur laut dan Masjid Al Hussain di barat daya tidak dimodelkan. Siluet tapak dipotong untuk dijadikan aset modular. Bahagian darat perlu disambung ke peta game. Air yang mengelilingi paparan hanyalah latar pratonton.
+
+• Fasad. Foto 12 April 2019 menunjukkan kemasan cerah berjalur, dua rabung segi tiga bertindih, kekisi kaca pada bahagian tinggi, tiang petak, kekuda di atas papan nama biru, tanda khas bas dan papan peta. Foto 7 Julai 2009 menunjukkan kekuda jingga serta tepi bumbung biru. Model memilih rupa 2019 dan menggunakan foto lama untuk membaca susunan kekuda serta lampu.
+• Bentuk tapak. Imej udara menunjukkan dewan hampir segi empat tepat, serambi terjulur, laluan melintasi jalan, siri bumbung selari dengan tebing dan ruang terbuka di sebelah barat. Dengan skala paparan kira-kira 0.297 m/piksel pada zum 19, anggaran dewan ialah 52 × 65 m, serambi 16 × 11 m dan muka dermaga 200 m. Ini anggaran visual. Panjang tapak model 202 m, lebar keseluruhan darat dan dermaga kira-kira 131 m.
+• Fungsi. Deskripsi Easybook menyebut terminal satu tingkat berbumbung dan empat tempat berlabuh termasuk satu untuk Ro-Ro. Model mentafsirkan tiga pintu penumpang dan satu kawasan Ro-Ro. Nombor pintu, kedudukan kaunter dan susunan laluan tidak disahkan.
+• Ketinggian, cerun bumbung, bahagian dalaman, perabot, peta ilustrasi, tulisan sekunder, corak tingkap, peralatan marin, warna, pokok, kenderaan dan feri ialah tafsiran artistik. Nama feri rekaan. Rupa semasa mungkin berubah. Tiada pengukuran di lokasi, pelan as-built atau imbasan LiDAR. Gunakan untuk visualisasi dan permainan sahaja.
+
+RUJUKAN
+Foto hadapan 2019
+https://commons.wikimedia.org/wiki/File:Kuala_Perlis_Ferry_Terminal.jpg
+Foto serambi 2009
+https://commons.wikimedia.org/wiki/File:Kuala_perlis_jetty_terminal.jpg
+Esri World Imagery, rujukan visual susun atur pesisir
+https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9
+OpenStreetMap contributors, semakan nama dan lokasi
+https://www.openstreetmap.org/node/1787922368
+Easybook, Kuala Perlis Jetty
+https://www.easybook.com/en-my/ferry/terminal/kuala-perlis-jetty
+
+Foto rujukan dan imej satelit tidak dibungkus sebagai tekstur. Geometri serta tekstur model dijana semula. Rujuk lesen dalam folder sumber untuk komponen paparan web.
+
+SUMBER
+Untuk bina semula pada Linux dengan Python 3.12, pasang numpy, scipy, Pillow dan embreex serta fon DejaVu. Dari direktori sumber jalankan 'OPENBLAS_NUM_THREADS=1 python build.py' selepas mencipta direktori web. Untuk menghasilkan fail Blender, gunakan 'blender -b --factory-startup --python pack_blender.py'. Untuk paparan web, salin index.html, style.css, manrope.woff2 dan Panduan.txt ke web, jalankan 'npm ci' dan 'npx esbuild viewer.js --bundle --minify --outfile=web/app.js'. Salin pakej ZIP ke web/Kuala-Perlis.zip untuk menu muat turun. Jalankan 'python -m http.server 3000 --directory web' dan buka http://localhost:3000.
